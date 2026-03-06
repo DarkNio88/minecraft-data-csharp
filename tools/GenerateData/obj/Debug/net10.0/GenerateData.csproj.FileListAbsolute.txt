@@ -1,0 +1,14 @@
+c:\Users\sonic\Desktop\minecraft-data\minecraft-data-csharp\tools\GenerateData\bin\Debug\net10.0\GenerateData.exe
+c:\Users\sonic\Desktop\minecraft-data\minecraft-data-csharp\tools\GenerateData\bin\Debug\net10.0\GenerateData.deps.json
+c:\Users\sonic\Desktop\minecraft-data\minecraft-data-csharp\tools\GenerateData\bin\Debug\net10.0\GenerateData.runtimeconfig.json
+c:\Users\sonic\Desktop\minecraft-data\minecraft-data-csharp\tools\GenerateData\bin\Debug\net10.0\GenerateData.dll
+c:\Users\sonic\Desktop\minecraft-data\minecraft-data-csharp\tools\GenerateData\bin\Debug\net10.0\GenerateData.pdb
+c:\Users\sonic\Desktop\minecraft-data\minecraft-data-csharp\tools\GenerateData\obj\Debug\net10.0\GenerateData.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\sonic\Desktop\minecraft-data\minecraft-data-csharp\tools\GenerateData\obj\Debug\net10.0\GenerateData.AssemblyInfoInputs.cache
+c:\Users\sonic\Desktop\minecraft-data\minecraft-data-csharp\tools\GenerateData\obj\Debug\net10.0\GenerateData.AssemblyInfo.cs
+c:\Users\sonic\Desktop\minecraft-data\minecraft-data-csharp\tools\GenerateData\obj\Debug\net10.0\GenerateData.csproj.CoreCompileInputs.cache
+c:\Users\sonic\Desktop\minecraft-data\minecraft-data-csharp\tools\GenerateData\obj\Debug\net10.0\GenerateData.dll
+c:\Users\sonic\Desktop\minecraft-data\minecraft-data-csharp\tools\GenerateData\obj\Debug\net10.0\refint\GenerateData.dll
+c:\Users\sonic\Desktop\minecraft-data\minecraft-data-csharp\tools\GenerateData\obj\Debug\net10.0\GenerateData.pdb
+c:\Users\sonic\Desktop\minecraft-data\minecraft-data-csharp\tools\GenerateData\obj\Debug\net10.0\GenerateData.genruntimeconfig.cache
+c:\Users\sonic\Desktop\minecraft-data\minecraft-data-csharp\tools\GenerateData\obj\Debug\net10.0\ref\GenerateData.dll

@@ -1,0 +1,11 @@
+c:\Users\sonic\Desktop\minecraft-data\minecraft-data-csharp\src\MinecraftData\obj\Debug\net10.0\MinecraftData.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\sonic\Desktop\minecraft-data\minecraft-data-csharp\src\MinecraftData\obj\Debug\net10.0\MinecraftData.AssemblyInfoInputs.cache
+c:\Users\sonic\Desktop\minecraft-data\minecraft-data-csharp\src\MinecraftData\obj\Debug\net10.0\MinecraftData.AssemblyInfo.cs
+c:\Users\sonic\Desktop\minecraft-data\minecraft-data-csharp\src\MinecraftData\obj\Debug\net10.0\MinecraftData.csproj.CoreCompileInputs.cache
+c:\Users\sonic\Desktop\minecraft-data\minecraft-data-csharp\src\MinecraftData\bin\Debug\net10.0\MinecraftData.deps.json
+c:\Users\sonic\Desktop\minecraft-data\minecraft-data-csharp\src\MinecraftData\bin\Debug\net10.0\MinecraftData.dll
+c:\Users\sonic\Desktop\minecraft-data\minecraft-data-csharp\src\MinecraftData\bin\Debug\net10.0\MinecraftData.pdb
+c:\Users\sonic\Desktop\minecraft-data\minecraft-data-csharp\src\MinecraftData\obj\Debug\net10.0\MinecraftData.dll
+c:\Users\sonic\Desktop\minecraft-data\minecraft-data-csharp\src\MinecraftData\obj\Debug\net10.0\refint\MinecraftData.dll
+c:\Users\sonic\Desktop\minecraft-data\minecraft-data-csharp\src\MinecraftData\obj\Debug\net10.0\MinecraftData.pdb
+c:\Users\sonic\Desktop\minecraft-data\minecraft-data-csharp\src\MinecraftData\obj\Debug\net10.0\ref\MinecraftData.dll
