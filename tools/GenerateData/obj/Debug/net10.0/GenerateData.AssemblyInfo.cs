@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GenerateData")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4e460a5570db3a7860f39d101161d8d2b3fc9c1b")]
 [assembly: System.Reflection.AssemblyProductAttribute("GenerateData")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GenerateData")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
